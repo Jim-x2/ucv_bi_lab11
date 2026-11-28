@@ -234,3 +234,5 @@ data/
 # Archivos temporales de Python
 __pycache__/
 *.pyc
+# Terraform plan files
+*.tfplan
