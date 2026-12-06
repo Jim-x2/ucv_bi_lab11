@@ -1,0 +1,11 @@
+{
+  "Name": "products",
+  "TableType": "EXTERNAL_TABLE",
+  "Parameters": {
+    "table_type": "ICEBERG",
+    "metadata_location": "s3://ucv-data-platform/warehouse/gold/products/metadata/v1.metadata.json"
+  },
+  "StorageDescriptor": {
+    "Location": "s3://ucv-data-platform/warehouse/gold/products/"
+  }
+}
