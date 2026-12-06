@@ -236,3 +236,21 @@ __pycache__/
 *.pyc
 # Terraform plan files
 *.tfplan
+cat >> .gitignore <<'EOF'
+
+# Airflow local
+airflow/airflow.db
+airflow/airflow.db-*
+airflow/simple_auth_manager_passwords.json.generated
+airflow/logs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Terraform
+terraform/.terraform/
+terraform/terraform.tfstate
+terraform/terraform.tfstate.backup
+EOF
