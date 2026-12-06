@@ -1,0 +1,108 @@
+{
+  "format-version" : 2,
+  "table-uuid" : "b83e9465-f329-40c2-b5b0-39be92ad58de",
+  "location" : "s3a://ucv-data-platform/warehouse/gold/products",
+  "last-sequence-number" : 1,
+  "last-updated-ms" : 1796592558318,
+  "last-column-id" : 8,
+  "current-schema-id" : 0,
+  "schemas" : [ {
+    "type" : "struct",
+    "schema-id" : 0,
+    "fields" : [ {
+      "id" : 1,
+      "name" : "category",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 2,
+      "name" : "total_products",
+      "required" : false,
+      "type" : "long"
+    }, {
+      "id" : 3,
+      "name" : "average_price",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 4,
+      "name" : "maximum_price",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 5,
+      "name" : "minimum_price",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 6,
+      "name" : "total_stock",
+      "required" : false,
+      "type" : "long"
+    }, {
+      "id" : 7,
+      "name" : "average_rating",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 8,
+      "name" : "processed_at",
+      "required" : false,
+      "type" : "timestamptz"
+    } ]
+  } ],
+  "default-spec-id" : 0,
+  "partition-specs" : [ {
+    "spec-id" : 0,
+    "fields" : [ ]
+  } ],
+  "last-partition-id" : 999,
+  "default-sort-order-id" : 0,
+  "sort-orders" : [ {
+    "order-id" : 0,
+    "fields" : [ ]
+  } ],
+  "properties" : {
+    "owner" : "hadoop",
+    "write.parquet.compression-codec" : "zstd"
+  },
+  "current-snapshot-id" : 5540793116533392077,
+  "refs" : {
+    "main" : {
+      "snapshot-id" : 5540793116533392077,
+      "type" : "branch"
+    }
+  },
+  "snapshots" : [ {
+    "sequence-number" : 1,
+    "snapshot-id" : 5540793116533392077,
+    "timestamp-ms" : 1796592558318,
+    "summary" : {
+      "operation" : "append",
+      "spark.app.id" : "local-1796592544750",
+      "added-data-files" : "1",
+      "added-records" : "24",
+      "added-files-size" : "3456",
+      "changed-partition-count" : "1",
+      "total-records" : "24",
+      "total-files-size" : "3456",
+      "total-data-files" : "1",
+      "total-delete-files" : "0",
+      "total-position-deletes" : "0",
+      "total-equality-deletes" : "0",
+      "engine-version" : "3.5.4-amzn-0",
+      "app-id" : "local-1796592544750",
+      "engine-name" : "spark",
+      "iceberg-version" : "Apache Iceberg d15ff14 (commit d15ff144c77dff98552ddb3c39a86a1130fd4e32)"
+    },
+    "manifest-list" : "s3a://ucv-data-platform/warehouse/gold/products/metadata/snap-5540793116533392077-1-2b3d5066-d7b0-46f7-a20e-1f87273f5752.avro",
+    "schema-id" : 0
+  } ],
+  "statistics" : [ ],
+  "partition-statistics" : [ ],
+  "snapshot-log" : [ {
+    "timestamp-ms" : 1796592558318,
+    "snapshot-id" : 5540793116533392077
+  } ],
+  "metadata-log" : [ ]
+}
